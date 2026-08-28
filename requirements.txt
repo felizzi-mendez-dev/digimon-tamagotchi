@@ -1,0 +1,3 @@
+# Dependencias del proyecto
+# v1 usa solo librería estándar (json, os)
+# v1.1 agregará: pytest
